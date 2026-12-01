@@ -1,0 +1,7 @@
+
+# Requerimientos para ejecutar code.py
+
+python>=3.13.3
+openai
+python-dotenv
+json
