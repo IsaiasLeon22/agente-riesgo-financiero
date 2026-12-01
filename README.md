@@ -19,13 +19,13 @@ Agente autónomo desarrollado en Python para analizar escenarios financieros, ev
 
 Instala las dependencias:
 
-Bash
+
 pip install -r requirements.txt
 Crea un archivo .env tomando como base .env example y agrega tus credenciales:
 
-Bash
+
 cp ".env example" .env
 Ejecuta el agente:
 
-Bash
+
 python AgenteFinzanzas.py
